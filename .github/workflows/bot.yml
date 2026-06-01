@@ -3,7 +3,7 @@ name: Telegram Bot
 on:
   workflow_dispatch:
   schedule:
-    - cron: '0 */5 * * *'
+    - cron: '*/4 * * * *'
 
 jobs:
   bot:
@@ -17,4 +17,4 @@ jobs:
       - run: python bot.py
         env:
           BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
-        timeout-minutes: 290
+        timeout-minutes: 240
